@@ -1,0 +1,10 @@
+{
+  "name": "PeriksaLJK",
+  "description": "Aplikasi pemeriksa hasil ujian siswa otomatis melalui pemindaian lembar jawaban untuk guru.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
